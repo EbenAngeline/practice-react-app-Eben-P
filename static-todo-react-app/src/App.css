@@ -2,9 +2,17 @@
   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   display: flex;
   align-content:right;
-
+  background-color: black;
+  -webkit-text-fill-color: azure;
+  
 }
-.ProfileContainer{
+
+.profile-card h3 {
+  -webkit-text-fill-color: red;
+}
+
+.ProfileContainer {
+  color :red;
  
   padding: 20px;
   background-color: aquamarine;
