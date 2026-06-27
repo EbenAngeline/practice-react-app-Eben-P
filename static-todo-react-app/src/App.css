@@ -1,0 +1,30 @@
+.App{ 
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  display: flex;
+  align-content:right;
+
+}
+.ProfileContainer{
+ 
+  padding: 20px;
+  background-color: aquamarine;
+
+}
+.ProfileContainer h1{
+  margin-bottom: 20px;
+  color: blue;
+}
+.ProfileCard {
+  border : 1px solid;
+  padding: 10px;
+  background-color: brown;
+}
+.ProfileCard h2{
+  margin-top: 0;
+  color: bisque;
+
+}
+.profileCard p{
+  color: teal;
+  font-size: small;
+}
